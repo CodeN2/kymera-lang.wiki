@@ -6,7 +6,7 @@ Kymera lang is a new programming language based on some parts of Python 3.x, Rub
 
 ## Naming
 Kymera is based on word **"Chimera"** that is:
-> a mythological, fire-breathing monster, commonly represented with a lion's head, a goat's body, and a serpent's tail.
+> _"...a mythological, fire-breathing monster, commonly represented with a lion's head, a goat's body, and a serpent's tail."_
  [[1]](http://www.dictionary.com/browse/chimera)
 
 Like a chimera, Kymera is created based on some parts of another languages:
