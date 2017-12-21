@@ -32,6 +32,7 @@ It try to join the best of all worlds (programming languages in this case), beca
 * Features of new programming languages.
 * Best practices are implemented by default, like implicit void return to function, private atributes to objects and public methods of objects.
 * Write code with a flexible syntax. For example, declaration of variable types and access modifiers is optional.
+* You can use in several things: Create console code, desktop GUI aplications, web sites, REST API, mobile apps, games, web scraping, AI, pentest, computer forensics, network applications and other things.
 
 ## Features
 * General-purpose programming language
