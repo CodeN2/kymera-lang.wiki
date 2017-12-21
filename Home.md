@@ -1,7 +1,7 @@
 ### Welcome to the kymera-lang wiki!
 ![Chimera Card - Ragnarok](https://vignette1.wikia.nocookie.net/ragnarok8812/images/6/64/ChimeraCard.png/revision/latest?cb=20130219000434)
 
-Kymera lang is a new programming language based on some parts of Python 3.x, Ruby, Go, C#, C and TypeScript.
+Kymera lang is a new programming language based on some parts of Python 3.x, Ruby, Go, C#, C, matlab and TypeScript.
 
 
 ## Naming
@@ -17,11 +17,26 @@ Like a chimera, Kymera is created based on some parts of another languages:
 * Use parallel programming like Go;
 * Use module system like Ruby and Go;
 * Use package manager like npm;
+* Use matrix operations and other some math methods of matlab;
+* Work with text like python and ruby;
+* Use braces like C# to define blocks;
 * And other things from this languages.
 
+## Why Kymera?
+It try to join the best of all worlds (programming languages in this case), because:
+* You write a little and do a lot of things like Pyhton and Ruby, different from java and c#.
+* You have a powerfull language because you can do almost everything you think with standard library or third party packages, and can do what Python 3.x, Ruby, Go, C#, C, matlab and TypeScript do with Kymera's way.
+* We like to do everything in a methodical and organized way. So it can be robust, secure, documented and standardized.
+* The error message is clear, and you don't need to use the stackoverflow to understand this messages.
+* Use OOP like C# and Java.
+* Features of new programming languages.
+* Best practices are implemented by default, like implicit void return to function, private atributes to objects and public methods of objects.
+* Write code with a flexible syntax. For example, declaration of variable types and access modifiers is optional.
 
 ## Features
-
+* General-purpose programming language
+* Implemented on all major platforms
+* Garbage collection
 
 ## Philosophy
 Kymera use python ([PEP 20](https://en.wikipedia.org/wiki/Zen_of_Python)) and ruby on rails ([DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) and [CoC](https://en.wikipedia.org/wiki/Convention_over_configuration)) philosophy.
@@ -54,6 +69,10 @@ Kymera also has its own philosophy:
 * Ever use Kymera design pattern.
 * Stop to use Java now.
 * Do more, write less.
+* Make Kymera very secure and speed.
+* Make standard library rich.
+* Just import modules that you really need.
+* Help us to make it a very good language.
 * Play Ragnarok.
 
 
