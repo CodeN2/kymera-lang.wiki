@@ -46,8 +46,52 @@ Sample:
     > null
 
 ## Console Output
-Console.println
-Console.print
+To print something on console you can use the 'Console' class methods, that is 'print' and 'println'. This is based on Java and C#. The 'Console' class can be implicit.
+
+* **Console.print -** Just print a text in your console.
+* **Console.println -** Print a text in your console and break line.
+
+**Syntaxe:**
+
+    Console.print(<value_to_print>)
+    Console.println(<value_to_print>)
+
+
+**Sample:**
+
+    Console.print("Hello ")
+    Console.print("Universe!")
+
+    # Output
+    > Hello Universe!
+
+-----
+
+    Console.println("Hello ")
+    Console.println("Universe!")
+
+    # Output
+    > Hello 
+    > Universe!
+
+or
+
+    print("Hello ")
+    print("Universe!")
+
+    # Output
+    > Hello Universe!
+
+-----
+
+    println("Hello ")
+    println("Universe!")
+
+    # Output
+    > Hello 
+    > Universe!
+
+
 ## Console User Input
 ## Comments
 //
