@@ -110,6 +110,7 @@ Exist two types of comments:
 
 * **Multi line comment -** Use **/*** to start a block comment line and use ***/** to end the comment block.
 
+
 **Sample:**
 
     /*
@@ -119,13 +120,33 @@ Exist two types of comments:
     */
 
 ## Constants
+In Kymera constants can be declared explicitly with the keyword **const** than most languages.
 
-### Syntax
-    PI = 3.141592653589793
+**Syntaxe:**
+
+    const PI = <value>
+
+
+**Sample:**
+
     const PI = 3.141592653589793
 
-You can use two ways to declare constants:
-You can use keyword const
+
+or implicit form using a word that start with uppercase like Ruby Lang.
+
+**Note:** We recommend that all characters must be in the upper case.
+
+
+**Syntaxe:**
+
+    <CONSTANT NAME WITH UPPERCASE> = <value>
+
+
+**Sample:**
+    
+    PI = 3.141592653589793
+
+
 ## Arithmetic Operators
 ## Assignment & Increment Operators
 
