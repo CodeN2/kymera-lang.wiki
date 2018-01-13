@@ -93,13 +93,36 @@ or
 
 
 ## Console User Input
+readKey
+readLine
+readLines
+readOptions
+
+
 ## Comments
-//
-#
-/*
-*/
+Exist two types of comments:
+* **One-line comment -** Use **#** or **//** to comment just actual line.
+
+**Sample:**
+
+    # Commented line
+    // Other commented line
+
+* **Multi line comment -** Use **/*** to start a block comment line and use ***/** to end the comment block.
+
+**Sample:**
+
+    /*
+    * This
+    * is
+    * commented!
+    */
 
 ## Constants
+
+### Syntax
+    PI = 3.141592653589793
+    const PI = 3.141592653589793
 
 You can use two ways to declare constants:
 You can use keyword const
@@ -107,83 +130,99 @@ You can use keyword const
 ## Assignment & Increment Operators
 
 
-## Conditionals
-
 ## Loops
 
-12 The if-else Statement
-13 The switch Statement
-14 The while Loop
-15 The for Loop
-16 The do-while Loop
-17 break and continue
-18 Logical Operators
-19 The Conditional Operator
-20 Basic Calculator
-21 Module 2 Quiz
+## Conditionals
+if-else Statement
+switch Statement
+
+    switch(<expression>) {
+        case <>:
+            <commands>
+            break
+        case <>:
+            <commands>
+            break
+        case <>:
+            <commands>
+            break
+        default:
+            <commands>
+            break
+    }
+
+
+while Loop
+    while(<condition>) {
+        <commands>
+    }
+
+do-while Loop
+    do {
+        <commands>
+    } while(<condition>))
+
+## for Loop
+### break and continue
+### Logical Operators
+### Conditional Operator
+### Basic Calculator
 
 
 ## Methods
+### Method Parameters
+### Multiple Parameters
+### Optional & Named Arguments
+### Passing Arguments
+### Method Overloading
+### Recursion
+### Making a Pyramid
 
-Introduction to Methods
-23 Method Parameters 3
-24 Multiple Parameters 2
-25 Optional & Named Arguments 2
-26 Passing Arguments 3
-27 Method Overloading 2
-28 Recursion 2
-29 Making a Pyramid 1
-30 Module 3 Quiz 5
-Module 4: Classes & Objects
+## Classes & Objects
+### Introduction
+### Value & Reference Types
+### Class Example
+### Encapsulation
+### Constructors
+### Properties
 
-31 Introduction 3
-32 Value & Reference Types 2
-33 Class Example 3
-34 Encapsulation 3
-35 Constructors 2
-36 Properties 5
-37 Module 4 Quiz 7
-Module 5: Arrays & Strings
 
-38 Arrays 4
-39 Using Arrays in Loops 3
-40 Multidimensional Arrays 2
-41 Jagged Arrays 1
-42 Array Properties & Methods 2
-43 Working with Strings 2
-44 Module 5 Quiz 5
-Module 6: More On Classes
+## Arrays & Strings
+### Arrays
+### Using Arrays in Loops
+### Multidimensional Arrays
+### Jagged Arrays
+### Array Properties & Methods
+### Working with Strings
 
-45 Destructors 2
-46 Static Members 4
-47 Static Classes 2
-48 this & readonly 2
-49 Indexers 2
-50 Operator Overloading 2
-51 Module 6 Quiz 6
-Module 7: Inheritance & Polymorphism
+## More On Classes
+### Destructors
+### Static Members
+### Static Classes
+### this & readonly
+### Indexers
+### Operator Overloading
 
-52 Inheritance 3
-53 Protected Members 2
-54 Derived Class Constructor & Destructor 2
-55 Polymorphism 4
-56 Abstract Classes 2
-57 Interfaces 2
-58 Nested Classes 1
-59 Namespaces 1
-60 Module 7 Quiz 7
-Module 8: Structs, Enums, Exceptions & Files
+## Inheritance & Polymorphism
+### Inheritance
+### Protected Members
+### Derived Class Constructor & Destructor
+### Polymorphism
+### Abstract Classes
+### Interfaces
+### Nested Classes
+### Namespaces
 
-61 Structs 2
-62 Enums 2
-63 Exception Handling 4
-64 Working with Files 2
-65 Module 8 Quiz 6
-Module 9: Generics
+## Structs, Enums, Exceptions & Files
+### Structs
+### Enums
+### Exception Handling
+### Working with Files
 
-66 Generic Methods 2
-67 Generic Classes 2
-68 Collections 2
+## Generics
+### Generic Methods
+### Generic Classes
+### Collections
 
 
 
@@ -235,13 +274,6 @@ until( x < y ) {
 
 }
 
-//podem ter o método continue e break.
-
-do {
-
-  //procedimento
-
-} until ( x < y )
 
 --Comentários:
 
