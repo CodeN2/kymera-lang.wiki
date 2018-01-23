@@ -148,23 +148,57 @@ or implicit form using a word that start with uppercase like Ruby Lang.
 
 
 ## Arithmetic Operators
+
+### Sum
+-- soma: +
+-- subtração: -
+-- multiplicação: *
+-- divisão: /
+-- módulo/resto: %
+-- exponenciação: ^ 
+
 ## Assignment & Increment Operators
 
-
-## Loops
-
 ## Conditionals
-if-else Statement
-switch Statement
+
+### if Statement
+
+    if (<expression>) {
+        <commands>
+    }
+
+    if (<expression>) {
+        <commands>
+    } else {
+        <commands>
+    }
+
+    if (<expression>) {
+        <commands>
+    } elif (<expression>) {
+        <commands>
+    } elif (<expression>) {
+        <commands>
+    } elif (<expression>) {
+        <commands>
+    } else {
+        <commands>
+    }
+
+### Ternary if
+
+    <variable or constant> = <expression> ? <command 1> : <command 2>
+
+### Switch Statement
 
     switch(<expression>) {
-        case <>:
+        case <value>:
             <commands>
             break
-        case <>:
+        case <value>:
             <commands>
             break
-        case <>:
+        case <value>:
             <commands>
             break
         default:
@@ -172,18 +206,28 @@ switch Statement
             break
     }
 
+## Loops
 
-while Loop
+### while Loop
+
     while(<condition>) {
         <commands>
     }
 
-do-while Loop
+### do-while Loop
     do {
         <commands>
     } while(<condition>))
 
-## for Loop
+### for Loop
+for elemento in elementos {
+  //procedimento
+}
+
+for (int x; x<10; x++) {
+  //procedimento
+}
+
 ### break and continue
 ### Logical Operators
 ### Conditional Operator
@@ -271,40 +315,6 @@ enum a
 **ponteiro_de_ponteiro
 global int a
 
---Estruturas de repetição:
-
-for elemento in elementos {
-  //procedimento
-}
-
-for (int x; x<10; x++) {
-  //procedimento
-}
-
-while ( x < y ) {
-  //procedimento
-}
-
-do {
-  //procedimento
-} while ( x < y )
-
-until( x < y ) {
-  yield
-  //procedimento
-
-}
-
-
---Comentários:
-
-#comentário de unica linha
-
-//comentário de unica linha
-
-/* comentário de
-*/multiplas linhas
-
 --Funções:
 func correr (var a) {
   //faz algo
@@ -330,27 +340,6 @@ funcao () {
 try{
 } execept {
 } finally {
-}
-
---Fluxo
-
-if (condição) {
-} else {
-}
-
-if (condicao 1) {
-} elif {
-}
-
-switch (valor) {
-  case 1:
-    //faça x
-    //break não é necessário
-  case 2, 3: 
-  default: 
-}
-
-unless (condicao) {
 }
 
 label a
